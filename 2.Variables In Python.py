@@ -14,3 +14,9 @@ print(type(c))
 print(type(d))
 print(type(e))
 print(type(f))
+print(type(g))
+
+#Type Conversion
+print(int(12.9))
+print(int("67"))
+print(type(str(90)))
