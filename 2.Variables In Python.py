@@ -5,3 +5,8 @@ print(a)
 print(b)
 
 #Data Types In Python
+c=5
+d="Python"
+e=2.5
+f=True
+g=None
