@@ -10,3 +10,5 @@ d="Python"
 e=2.5
 f=True
 g=None
+print(c)
+print(d)
