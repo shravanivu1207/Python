@@ -12,3 +12,5 @@ f=True
 g=None
 print(type(c))
 print(type(d))
+print(type(e))
+print(type(f))
