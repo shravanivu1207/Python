@@ -34,3 +34,18 @@ print(a/b)
 print(b**a)
 print(a%b)
 print(a//b)
+
+#Assigning Values To A Multiple variables
+a,b,c=10,20,30
+print(a,b,c)
+
+#Assigning Same Values To Multiple Variable In Same Line
+a=b=c=100
+print(a,b,c)
+
+#Swaping 2 Variables
+a=10
+b=20
+a,b=b,a
+print(a)
+print(b)
