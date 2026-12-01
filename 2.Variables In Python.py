@@ -21,8 +21,23 @@ print(int(12.9))
 print(int("67"))
 print(type(str(90)))
 print(int(float("12.78")))
-print(type(bool("True")))#????????????????????
-print(type(bool("34"))) #?????????????????????
+print(type(bool("34")))
+print(type(bool("")))
+print(bool("56"))
+print(bool(""))
+print(bool(0))
+print(bool())
+print(bool("empty"))
+print(bool(False))
+
+x=89
+if x==34:
+    print("Take Path 1")
+else :
+    print("Take Path 2")
+    """There is only one bool() rule in Python.
+      Whether Python runs it behind an if or you call bool() directly in type conversion, 
+      it uses the exact same function (empty/0 = False, anything else = True)."""
 
 #Arithmetic Operators
 a=10

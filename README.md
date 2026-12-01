@@ -6,8 +6,8 @@ A structured repository documenting daily Python programming exercises and code 
 
 | File Name | Topic |
 | :--- | :--- |
-| `1.First line of code` | Introduction to Coding and Python |
-| `2.Variables In Python` | Python Variables and Data Types  |
+| `1.First line of code.py` | Introduction to Coding and Python |
+| `2.Variables In Python.py` | Python Variables and Data Types  |
 ## Prerequisites
 - Python 3.x
 
