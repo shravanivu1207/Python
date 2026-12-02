@@ -29,6 +29,9 @@ print(bool(0))
 print(bool())
 print(bool("empty"))
 print(bool(False))
+print(type(str(True)))
+print(type(float(True)))
+print(type(float("32.89")))
 
 x=89
 if x==34:
