@@ -67,3 +67,10 @@ b=20
 a,b=b,a
 print(a)
 print(b)
+
+####
+print(float(True))
+print(float(False))
+print(str(True))
+print(type(str(True)))
+print(type(True))
