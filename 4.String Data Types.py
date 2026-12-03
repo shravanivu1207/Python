@@ -1,0 +1,5 @@
+#Common String Operations
+#1.Concatenation
+a='app'
+b='le'
+print(a+b)
