@@ -10,4 +10,9 @@ girlage = input("Enter Girl age - ")
 agediffer = abs((int(boyage)) - (int(girlage)))
 print(type(agediffer))
 print(f"{boyname} loves {girlname}. And age difference is {agediffer}")
-print(boyname )
+print(boyname + " loves " + girlname + "." " And age difference is " +str(agediffer))
+
+#Escape Sequence In Python
+print("hello\nworld")
+print("hello\tworld")
+print("this is backlash - \\")
