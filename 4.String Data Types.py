@@ -15,9 +15,38 @@ print("namaskara "*4)
 #String Methods
 #1.upper()
 print("Namaskara".upper()) #takes no arguments
+
+#2.lower()
 print("NAMASKARA".lower()) #takes no arguments
+
+#3.strip()
 print("        P Ython   ".strip())
 print("   \"       P Ython   \"   ".strip())
 w="banana"
-print(w.strip("a,b")) #takes only one argument
+print(w.strip("ba")) #takes only one argument   
+'''
+here we know need to put comma btw the argument "ba",still it considers 
+as indiviual character
+'''
 print("apple".strip("a"))
+
+#4.replace(old,new)
+print("Welcome To Java".replace("Java","Python"))
+print("banana".replace("a","o",2))
+
+#Accessing String Characters
+#1.Indexing
+abc="Python"
+print(abc[2])
+print(abc[-2])
+
+#2.Slicing
+err="Hello"
+print(err[:3])
+print(err[::1])
+print(err[::-1])
+print(err[::2])
+xyz="Welcome To PytHON"
+print(xyz[:9])
+wqe="mangoes"
+print(wqe[1:4:2])
