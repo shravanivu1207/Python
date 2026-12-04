@@ -18,3 +18,6 @@ print("Namaskara".upper())
 print("NAMASKARA".lower())
 print("        P Ython   ".strip())
 print("   \"       P Ython   \"   ".strip())
+w="banana"
+print(w.strip("a,b"))
+print("apple".strip("a"))
