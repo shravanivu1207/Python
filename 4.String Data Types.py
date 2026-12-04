@@ -11,3 +11,10 @@ print(c)
 s="100 "*3
 print(s)
 print("namaskara "*4)
+
+#String Methods
+#1.upper()
+print("Namaskara".upper())
+print("NAMASKARA".lower())
+print("        P Ython   ".strip())
+print("   \"       P Ython   \"   ".strip())
