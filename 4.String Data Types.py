@@ -14,10 +14,10 @@ print("namaskara "*4)
 
 #String Methods
 #1.upper()
-print("Namaskara".upper())
-print("NAMASKARA".lower())
+print("Namaskara".upper()) #takes no arguments
+print("NAMASKARA".lower()) #takes no arguments
 print("        P Ython   ".strip())
 print("   \"       P Ython   \"   ".strip())
 w="banana"
-print(w.strip("a,b"))
+print(w.strip("a,b")) #takes only one argument
 print("apple".strip("a"))
