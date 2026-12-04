@@ -4,3 +4,5 @@ a='app'
 b='le'
 print(a+b)
 print("man" + "go")
+c="app" + " " + "le"
+print(c)
