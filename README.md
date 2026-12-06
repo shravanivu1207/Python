@@ -9,7 +9,7 @@ A structured repository documenting daily Python programming exercises and code 
 | `1.First line of code.py` | Introduction to Coding and Python |
 | `2.Variables In Python.py` | Python Variables and Data Types | 
 | `3.Input and Output.py` | Input and output functions, Escape Squences |
-| `4.String Data Types.py' | String Methods, Accessing String Charcters, And String Operations |
+| `4.String Data Types.py` | String Methods, Accessing String Charcters, And String Operations |
 ## Prerequisites
 - Python 3.x
 

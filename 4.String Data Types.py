@@ -50,3 +50,26 @@ xyz="Welcome To PytHON"
 print(xyz[:9])
 wqe="mangoes"
 print(wqe[1:4:2])
+print(wqe[-4:-7:-2])
+print(wqe[3:1:-2])
+print(wqe[3:0:-2])
+print(wqe[-7:-4:2])
+
+#Length of String
+print(len("welcome To java"))
+
+az='''chandan said "hello"   
+darshan said 'hi' '''
+print(az)  #For multi-line string - triple coats for compulosary
+az='''
+chandan said 'hello'
+    darshan said 'hi'  
+    '''
+print(az)
+
+iu="python"
+print(iu.replace("","-"))
+nv="  ja  va  "
+print(nv.replace(" ","-"))
+lk="hello world"
+print(len(lk.replace(" ","")))
