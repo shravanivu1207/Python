@@ -26,3 +26,9 @@ print((a>b) or (b>a) and (c>a))
 print(not(a>b))
 
 #Membership Operators
+a="python" #also similar in lists and tuples
+print("p" in a)
+v="648832"
+print("2" in v)
+m="43.90"
+print("." in m)
