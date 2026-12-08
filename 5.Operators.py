@@ -32,3 +32,10 @@ v="648832"
 print("2" in v)
 m="43.90"
 print("." in m)
+
+#Bitwise Operator
+ds=4
+dc=5
+print(ds&dc)
+print(ds|dc)
+print(ds^dc)
