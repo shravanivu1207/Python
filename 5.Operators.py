@@ -40,4 +40,5 @@ print(ds&dc)
 print(ds|dc)
 print(ds^dc)
 print(~dc) #~(a) = -(a+1)
-
+print(dc<<1)
+print(dc>>1)
