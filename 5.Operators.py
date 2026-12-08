@@ -39,3 +39,5 @@ dc=5
 print(ds&dc)
 print(ds|dc)
 print(ds^dc)
+print(~dc) #~(a) = -(a+1)
+
