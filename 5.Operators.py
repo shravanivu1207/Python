@@ -42,3 +42,4 @@ print(ds^dc)
 print(~dc) #~(a) = -(a+1)
 print(dc<<1) #when we do left shift value increases 
 print(dc>>1) #when we do right shift value decreases
+
