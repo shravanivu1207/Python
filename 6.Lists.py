@@ -5,3 +5,7 @@ print(qw)
 #Accessing List Elements
 print(qw[0])
 print(qw[-1][1][1])
+
+#Changing a specific elements in Lists
+qw[0] = 3
+print(qw)
