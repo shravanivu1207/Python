@@ -9,3 +9,7 @@ print(qw[-1][1][1])
 #Changing a specific elements in Lists
 qw[0] = 3
 print(qw)
+
+#append()- Add elements to the end of the list
+qw.append(3)
+print(qw)
