@@ -17,3 +17,8 @@ print(qw)
 #insert()- insert a element to specifc index
 qw.insert(3,"grapes")
 print(qw)
+
+#remove()
+er=[2,9,4,2]
+er.remove(2)
+print(er)
