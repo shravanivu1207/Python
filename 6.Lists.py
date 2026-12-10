@@ -13,3 +13,7 @@ print(qw)
 #append()- Add elements to the end of the list
 qw.append(3)
 print(qw)
+
+#insert()- insert a element to specifc index
+qw.insert(3,"grapes")
+print(qw)
