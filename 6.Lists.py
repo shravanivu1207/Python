@@ -22,3 +22,9 @@ print(qw)
 er=[2,9,4,2]
 er.remove(2)
 print(er)
+
+#pop()
+er.pop()
+print(er)
+er.pop(1)
+print(er)
