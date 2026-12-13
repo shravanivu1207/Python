@@ -28,3 +28,7 @@ er.pop()
 print(er)
 er.pop(1)
 print(er)
+er.clear()
+print(er)
+
+s=[3,9,8,7,4,0,1,2,6]
