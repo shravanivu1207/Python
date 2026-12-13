@@ -32,3 +32,4 @@ er.clear()
 print(er)
 
 s=[3,9,8,7,4,0,1,2,6]
+print(s[1:4])
