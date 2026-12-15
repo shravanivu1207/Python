@@ -23,7 +23,8 @@ print("NAMASKARA".lower()) #takes no arguments
 print("        P Ython   ".strip())
 print("   \"       P Ython   \"   ".strip())
 w="banana"
-print(w.strip("ba")) #takes only one argument   
+print(w.strip("ba"))
+print(w.strip("ab")) #takes only one argument   
 '''
 here we know need to put comma btw the argument "ba",still it considers 
 as indiviual character

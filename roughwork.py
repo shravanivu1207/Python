@@ -1,1 +1,1 @@
-print(int(float("32.89")))
+print(int(True))
