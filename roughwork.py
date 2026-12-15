@@ -1,2 +1,1 @@
-print(type(str(True)))
-print(type(True))
+print(int(float("32.89")))

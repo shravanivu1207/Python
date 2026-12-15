@@ -27,8 +27,8 @@ print(bool("56"))
 print(bool(""))
 print(bool(0))
 print(bool())
-print(bool("empty"))
-print(bool(False))
+print(bool("empty")) #True
+print(bool(False)) #False
 print(type(str(True)))
 print(type(float(True)))
 print(type(float("32.89")))

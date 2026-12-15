@@ -31,8 +31,20 @@ print(er)
 er.clear()
 print(er)
 
-s=[3,9,8,7,4,0,1,2,6]
+s=[3,9,8,7,4,0,0.9,1,2,6]
 print(s[1:4])
 print(s[::2])
 print(s[::-2])
 print(s[-1::-1])
+
+#Lists common functions and methods
+#1.len()
+print(len(s))
+
+#sorted()-- returns a new sorted list without changing the orginial lists
+r=['b','c','a']
+print(sorted(r))
+
+#sum()--returns the sum of elements in lists(only for numerical list)
+print(sum(s))
+
