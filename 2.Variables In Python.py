@@ -39,8 +39,8 @@ if x==34:
 else :
     print("Take Path 2")
     """There is only one bool() rule in Python.
-      Whether Python runs it behind an if or you call bool() directly in type conversion, 
-      it uses the exact same function (empty/0 = False, anything else = True)."""
+      Whether Python runs it behind an 'if' or you call bool() directly in type conversion, 
+      it uses the exact same function (empty/0/"" = False, anything else = True)."""
 
 #Arithmetic Operators
 a=10
