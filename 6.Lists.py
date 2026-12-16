@@ -58,3 +58,8 @@ print(vb.count(5))
 #reverse()--it reverse the elements of the list
 vb.reverse()
 print(vb)
+
+#sort()--sorts the elements of the list(ascending order by default)
+va=[3,1,0,5,2]
+va.sort()
+print(va)
