@@ -48,3 +48,6 @@ print(sorted(r))
 #sum()--returns the sum of elements in lists(only for numerical list)
 print(sum(s))
 
+#index(element)-- returns a index of the first occurence of specified element
+vb=["a",5,5,12.09]
+print(vb.index(5))
