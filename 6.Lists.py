@@ -54,3 +54,7 @@ print(vb.index(5))
 
 #count(element)--returns the number of occurrences of a element in the lists
 print(vb.count(5))
+
+#reverse()--it reverse the elements of the list
+vb.reverse()
+print(vb)
