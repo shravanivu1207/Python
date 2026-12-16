@@ -51,3 +51,6 @@ print(sum(s))
 #index(element)-- returns a index of the first occurence of specified element
 vb=["a",5,5,12.09]
 print(vb.index(5))
+
+#count(element)--returns the number of occurrences of a element in the lists
+print(vb.count(5))
