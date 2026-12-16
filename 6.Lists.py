@@ -63,3 +63,5 @@ print(vb)
 va=[3,1,0,5,2]
 va.sort()
 print(va)
+
+#nested lists
