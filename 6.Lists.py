@@ -65,3 +65,9 @@ va.sort()
 print(va)
 
 #nested lists
+ty=[
+    [1,3,"a",5],
+    [6,4,0]
+]
+print(ty)
+print(ty[1][1])
