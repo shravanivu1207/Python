@@ -16,3 +16,5 @@ w=(0,7,9)
 v=("hu","ha")
 print(w+v) 
 
+xc=(2,9,"hi")*3
+print(xc)
