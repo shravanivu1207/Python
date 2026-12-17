@@ -18,3 +18,7 @@ print(w+v)
 
 xc=(2,9,"hi")*3
 print(xc)
+
+#tuple methods
+print(bv.count(5))
+print(bv.index("weq"))
