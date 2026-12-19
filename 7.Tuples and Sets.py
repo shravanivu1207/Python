@@ -22,3 +22,17 @@ print(xc)
 #tuple methods
 print(bv.count(5))
 print(bv.index("weq"))
+
+#sets
+hj={3,"hello",80.9,1}
+print(hj)
+print(type(hj))
+
+#creating a empty set
+s=set()
+print(s)
+print(type(s))
+
+w={3,9,0,2}
+w.clear()
+print(w)
