@@ -36,3 +36,10 @@ print(type(s))
 w={3,9,0,2}
 w.clear()
 print(w)
+
+v={3,0,9}
+r={4,5,1,2}
+print(v|r)
+print(v&r)
+print(v-r)
+print(v^r)
