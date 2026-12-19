@@ -29,7 +29,7 @@ print(hj)
 print(type(hj))
 
 #creating a empty set
-s=set()
+s=set() #s={} - it creates empty dic not empty set
 print(s)
 print(type(s))
 
@@ -37,9 +37,16 @@ w={3,9,0,2}
 w.clear()
 print(w)
 
+#set operations
 v={3,0,9}
 r={4,5,1,2}
 print(v|r)
 print(v&r)
 print(v-r)
 print(v^r)
+
+#set methods
+lk={2,9,4,3,1,2}
+print(lk)
+lk.add(0)
+print(lk)
