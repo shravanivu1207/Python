@@ -2,7 +2,7 @@
 print("Namaskara, Welcome To Python")
 
 #Dynamically Typed
-a=10
+a=2
 print(a)
 a='PYTHON'
 print(a)
