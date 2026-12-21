@@ -4,3 +4,10 @@ ds={
     'b' : "Ball"
 }
 print(ds)
+
+#Accessing Dictionaries
+print(ds['a'])
+
+#Accessing Dictionaries Using get() func. -- It doesn't throw a error if key is not found
+print(ds.get('b'))
+print(ds.get('c'))
