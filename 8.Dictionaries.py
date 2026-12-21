@@ -12,3 +12,9 @@ print(ds['a'])
 print(ds.get('b'))
 print(ds.get('c'))
 print(ds.get('c'),"Not Found")
+
+#Adding and Updating the elements
+ds['c']='Cat'
+print(ds)
+ds['a']='Apples'
+print(ds)
