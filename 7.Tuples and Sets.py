@@ -50,7 +50,7 @@ lk={2,9,4,3,1,2}
 print(lk)
 lk.add(0)
 print(lk)
-lk.remove(0)
+aq=lk.remove(0)
 print(lk)
 lk.discard(0)
 print(lk)
