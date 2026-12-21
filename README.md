@@ -12,6 +12,8 @@ A structured repository documenting daily Python programming exercises and code 
 | `4.String Data Types.py` | String Methods, Accessing String Charcters, And String Operations |
 | `5.Operators.py` | Different Types of Operators In python |
 | `6.Lists.py` | List Operations,Functions, And Methods |
+| `7.Tuples and sets.py` | Tuples and Sets Operations |
+
 ## Prerequisites
 - Python 3.x
 
